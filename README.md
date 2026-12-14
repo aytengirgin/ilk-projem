@@ -1,17 +1,22 @@
-Çalışma Modelleri Araştırma Projesi
+Çalışma Modellerinin Çalışan Verimliliği Üzerindeki Etkisi
 
 Projenin Amacı
 
-Bu projede uzaktan çalışma günleri ile çalışan verimliliği arasındaki ilişki incelenmiştir.
+Bu projede uzaktan, hibrit ve ofisten çalışma modellerinin çalışan verimliliği üzerindeki etkisi incelenmektedir. Üç farklı çalışma modeli verimlilik puanları üzerinden karşılaştırılmaktadır.
 
 Kullanılan Veri Seti
 
 - Veri seti: Remote Worker Productivity Dataset
 - Dosya biçimi: CSV
-- Gözlem sayısı: 1500
-- Değişken sayısı: 30
+- Gözlem sayısı: 1500 (kod çıktısıyla doğrulanmalıdır)
+- Değişken sayısı: 30 (kod çıktısıyla doğrulanmalıdır)
 - Veri kaynağı: https://huggingface.co/datasets/nprak26/remote-worker-productivity
-- Lisans: Doğrulanacak
+
+Çalışma Modellerinin Sınıflandırılması
+
+- 0 gün: Ofisten çalışma
+- 1–4 gün: Hibrit çalışma
+- 5 gün: Uzaktan çalışma
 
 Kullanılan Araçlar
 
@@ -22,18 +27,38 @@ Kullanılan Araçlar
 
 Yapılan Analizler
 
-- Veri setinin boyutunun incelenmesi
+- Veri setinin incelenmesi
 - Eksik verilerin kontrol edilmesi
-- Sayısal değişkenlerin özetlenmesi
-- Uzaktan çalışma gününe göre ortalama verimlilik analizi
-- Grafik oluşturulması
+- Çalışma modellerinin sınıflandırılması
+- Çalışma modellerine göre ortalama verimlilik analizi
+- Verimlilik puanlarının karşılaştırılması
+- Grafik ve tabloların oluşturulması
 
-Ekip Katkıları
+UML Diyagramları
 
-Ekip üyeleri ve görevleri: [Buraya ekip üyelerini ve görevlerini yazın.]
+Use Case Diyagramı
 
-Çıktılar
+"Use Case Diagram" (use_case_verimlilik.png)
 
-- grafik.png
-- kullanilan_veri.csv
-- Çalışma_Modeleri_Arastirma_Projesi.ipynb
+Activity Diyagramı
+
+"Activity Diagram" (activity_verimlilik.png)
+
+Class Diyagramı
+
+"Class Diagram" (class_verimlilik.png)
+
+Proje Çıktıları
+
+- Veri analizi ve karşılaştırma grafikleri
+- Verimlilik analiz tabloları
+- UML diyagramları
+- Google Colab üzerinde çalışan Python kodları
+
+Google Colab
+
+"Projeyi Google Colab üzerinde açmak için tıklayın" (https://colab.research.google.com/drive/1OWMvFELFzFT26XcXyUo4UBdLdM_gnqi6)
+
+Projenin Kapsamı
+
+Bu araştırma yalnızca çalışma modellerinin çalışan verimliliği üzerindeki etkisine odaklanmaktadır.
