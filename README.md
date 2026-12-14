@@ -62,3 +62,19 @@ Google Colab
 Projenin Kapsamı
 
 Bu araştırma yalnızca çalışma modellerinin çalışan verimliliği üzerindeki etkisine odaklanmaktadır.
+Yazılım Testleri
+
+Projede yazılım testleri için PyTest aracı kullanılmıştır.
+
+Toplam 6 test gerçekleştirilmiştir:
+
+1. Ofisten çalışma modelinin sınıflandırılması
+2. Hibrit çalışma modelinin sınıflandırılması
+3. Uzaktan çalışma modelinin sınıflandırılması
+4. Eksik değer kontrolü
+5. Geçersiz değer kontrolü
+6. Verimlilik hesaplama kontrolü
+
+Test sonucu: 6 test başarılı (6 passed).
+
+Test aracı: PyTest
